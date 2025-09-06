@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pratheek Kurapati</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        display: flex;
+        height: 100vh;
+      }
+
+      .sidebar {
+        width: 220px;
+        background-color: #1e1e2f;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        padding-top: 20px;
+      }
+
+      .sidebar h2 {
+        text-align: center;
+        margin-bottom: 30px;
+      }
+
+      .sidebar a {
+        padding: 15px 20px;
+        text-decoration: none;
+        color: white;
+        transition: background 0.3s;
+      }
+
+      .sidebar a:hover {
+        background-color: #33334d;
+      }
+
+      .main-content {
+        flex: 1;
+        padding: 30px;
+        background-color: #f4f4f4;
+        overflow-y: auto;
+      }
+
+      .main-content h1 {
+        color: #333;
+      }
+
+      .main-content img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+        margin-top: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      }
+
+      .content-section {
+        display: none;
+      }
+
+      .content-section.active {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="sidebar">
+      <h2>Pratheek</h2>
+      <a href="#" onclick="showSection('home')">Home</a>
+      <a href="#" onclick="showSection('about')">About</a>
+      <a href="#" onclick="showSection('gallery')">Gallery</a>
+      <a href="#" onclick="showSection('contact')">Contact</a>
+    </div>
+
+    <div class="main-content">
+      <div id="home" class="content-section active">
+        <h1>Welcome to Pratheek's Page</h1>
+        <p>
+          This website is dedicated to Pratheek Kurapati – anime lover, tech
+          enthusiast, and more!
+        </p>
+        <!-- ✅ Your uploaded image -->
+        <img src="demon slayer.webp" alt="Demon Slayer Image" />
+      </div>
+
+      <div id="about" class="content-section">
+        <h1>About Pratheek</h1>
+        <p>
+          Pratheek Kurapati is passionate about coding, anime (especially Demon
+          Slayer), and all things tech. He enjoys exploring new technologies,
+          solving problems, and learning continuously.
+        </p>
+      </div>
+
+      <div id="gallery" class="content-section">
+        <h1>Gallery</h1>
+
+        <p>
+          Here's a collection of some favorite anime moments and tech adventures
+          <img src="JzL1NLQvok7Pghe9W5PP2XNV.png" />
+        </p>
+      </div>
+
+      <div id="contact" class="content-section">
+        <h1>Contact</h1>
+        <p>
+          You can reach Pratheek via email at
+          <strong>pratheek@example.com</strong>.
+        </p>
+      </div>
+    </div>
+
+    <script>
+      function showSection(id) {
+        const sections = document.querySelectorAll(".content-section");
+        sections.forEach((section) => section.classList.remove("active"));
+        document.getElementById(id).classList.add("active");
+      }
+    </script>
+  </body>
+</html>
